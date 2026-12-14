@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "donuthud",
+	"version": "${version}",
+	"name": "TheSpearMace's Donutmod - Ultimate Edition 2.0",
+	"description": "Profit HUD, TikTok LIVE giveaways and mini games, pay confirm, custom skies and a black-and-gold menu.",
+	"authors": [
+		"You"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"nl.donuthud.DonutHudMod"
+		],
+		"client": [
+			"nl.donuthud.client.DonutHudClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

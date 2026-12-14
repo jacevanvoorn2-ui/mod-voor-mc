@@ -1,0 +1,9 @@
+{
+  "name": "donuthud-tiktok-bridge",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "tiktok-live-connector": "^2.6.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "key.category.donuthud.main": "TheSpearMace's Donutmod",
+  "key.donuthud.menu": "Open / close menu (default: backslash)",
+  "key.donuthud.pay_confirm": "Pay Confirm: confirm payment",
+  "key.donuthud.pay_cancel": "Pay Confirm: cancel payment",
+  "key.donuthud.next_sky": "Next sky",
+  "key.donuthud.toggle_hud": "Show / hide profit HUD",
+  "key.donuthud.start_game": "Start / draw current game"
+}
